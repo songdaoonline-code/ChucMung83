@@ -27,8 +27,8 @@ app.get("/api/message", (req,res)=>{
   res.json(db[id]);
  }else{
   res.json({
-   title:"Không tìm thấy lời chúc",
-   message:"Link này không tồn tại.",
+   title:"Chúc mừng 8.3",
+   message:"Chúc Ánh Thư 8/3 dui dẻ",
    from:""
   });
  }
